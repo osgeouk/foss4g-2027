@@ -9,6 +9,7 @@ title: Travel Grant Programme
 <script lang="ts">
   import Heading from '$components/Heading.svelte';
   import Link from '$components/Link.svelte';
+  import GiantButton from '$components/GiantButton.svelte';
 </script>
 
 <Heading>Travel Grant Programme</Heading>
@@ -92,7 +93,7 @@ A small number of places may be reserved for unique and outstanding applications
 
 <h2 id="how-to-apply">How to apply</h2>
 
-Please apply using the [Travel Grant Programme application form](https://forms.gle/bGm2KJe8hXHqN8Lw6).
+<GiantButton href="https://forms.gle/bGm2KJe8hXHqN8Lw6">Apply for a Travel Grant</GiantButton>
 
 Applicant data will be kept confidential and only used for assessing TGP applications. Please make sure the email address you provide is regularly monitored, as the selection committee may contact you for clarification.
 

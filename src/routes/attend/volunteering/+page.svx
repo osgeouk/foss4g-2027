@@ -9,6 +9,7 @@ title: Volunteering
 <script lang="ts">
   import Heading from '$components/Heading.svelte';
   import Link from '$components/Link.svelte';
+  import GiantButton from '$components/GiantButton.svelte';
 </script>
 
 <Heading>Volunteering</Heading>
@@ -36,4 +37,6 @@ We have a range of perks to offer you for your help during our conference includ
 
 ## Want to volunteer?
 
-Please register your interest using our [volunteer sign-up form](https://forms.gle/yapDyRtaT1ZSPAHNA) and we will share more information in due course.
+Please register your interest using our volunteer sign-up form and we will share more information in due course.
+
+<GiantButton href="https://forms.gle/yapDyRtaT1ZSPAHNA">Sign up to Volunteer</GiantButton>
