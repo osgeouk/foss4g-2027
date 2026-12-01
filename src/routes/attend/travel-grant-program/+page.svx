@@ -17,7 +17,7 @@ title: Travel Grant Programme
 
 FOSS4G 2027 in Bristol (23–29 August 2027) will again offer a Travel Grant Programme (TGP) to help community members attend who would otherwise be unable to. This page outlines how the programme is expected to work, based on previous FOSS4G conferences.
 
-[Join our Mailing List](https://mailchi.mp/foss4g/mailing-list) to be notified when TGP applications open.
+Applications are now open. See [How to apply](#how-to-apply) for the application form.
 
 ## About the TGP
 
@@ -90,7 +90,7 @@ A small number of places may be reserved for unique and outstanding applications
 - Grant recipients are expected to volunteer during the conference. See [Volunteering](/attend/volunteering) for more information.
 - Unsuccessful applicants may be offered a place on a standby list in case grants become available.
 
-## How to apply
+<h2 id="how-to-apply">How to apply</h2>
 
 Please apply using the [Travel Grant Programme application form](https://forms.gle/bGm2KJe8hXHqN8Lw6).
 
