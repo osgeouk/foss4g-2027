@@ -93,11 +93,11 @@ A small number of places may be reserved for unique and outstanding applications
 
 <h2 id="how-to-apply">How to apply</h2>
 
-<GiantButton href="https://forms.gle/bGm2KJe8hXHqN8Lw6">Apply for a Travel Grant</GiantButton>
-
 Applicant data will be kept confidential and only used for assessing TGP applications. Please make sure the email address you provide is regularly monitored, as the selection committee may contact you for clarification.
 
 If you have any questions about the Travel Grant Programme, please email the [TGP Committee](mailto:tgp@foss4g.org).
+
+<GiantButton href="https://forms.gle/bGm2KJe8hXHqN8Lw6">Apply for a Travel Grant</GiantButton>
 
 ## Previous programmes
 
