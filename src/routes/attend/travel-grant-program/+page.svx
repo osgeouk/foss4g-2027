@@ -33,7 +33,7 @@ You can support the programme by [donating to the OSGeo Travel Grant Program](ht
 | Milestone                        | Date |
 | -------------------------------- | ---- |
 | Applications open                | TBC  |
-| Applications close               | TBC  |
+| Applications close               | 31 January 2027 |
 | Evaluation of applications       | TBC  |
 | Applicants notified of outcome   | TBC  |
 
