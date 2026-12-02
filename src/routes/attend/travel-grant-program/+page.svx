@@ -85,7 +85,7 @@ A small number of places may be reserved for unique and outstanding applications
 ## Conditions
 
 - You must be able to cover the direct costs of your travel to Bristol upfront.
-- You are responsible for holding a valid visa for entry to the United Kingdom, if required.
+- You are responsible for holding a [valid visa for entry to the United Kingdom](/attend/uk-visa-information), if required.
 - Successful applicants receive a conference pass, and expenses are reimbursed up to the grant limit after checking in at the registration desk.
 - Advance payment, or direct payment of specific travel costs, may be possible in cases of demonstrated need. Please get in touch if paying upfront would prevent you from attending.
 - Grant recipients are expected to volunteer during the conference. See [Volunteering](/attend/volunteering) for more information.
@@ -103,8 +103,8 @@ If you have any questions about the Travel Grant Programme, please email the [TG
 
 Find out how the Travel Grant Programme has run at previous FOSS4G conferences:
 
-- [FOSS4G 2022 Firenze](https://2022.foss4g.org/travel_grant_programme.php)
-- [FOSS4G 2023 Prizren](https://2023.foss4g.org/register/travel-grant/)
-- [FOSS4G 2024 Belém](https://2024.foss4g.org/en/travel-grant-program/)
-- [FOSS4G 2025 Auckland](https://2025.foss4g.org/attend/travel-grant-program)
 - [FOSS4G 2026 Hiroshima](https://2026.foss4g.org/en/register/travel-grant/)
+- [FOSS4G 2025 Auckland](https://2025.foss4g.org/attend/travel-grant-program)
+- [FOSS4G 2024 Belém](https://2024.foss4g.org/en/travel-grant-program/)
+- [FOSS4G 2023 Prizren](https://2023.foss4g.org/register/travel-grant/)
+- [FOSS4G 2022 Firenze](https://2022.foss4g.org/travel_grant_programme.php)
