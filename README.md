@@ -27,3 +27,8 @@ Page content is stored in `/src/routes/`
 For the url `https://<site-root>/sponsorship`
 
 The content is at `/src/routes/sponsorship/+page.svx`
+
+## Using Codespaces
+
+This is a [short intro](https://github.com/osgeouk/osgeo.uk/wiki/Contributing-via-Codespaces---Copilot) on contributing via Codespaces, written for the OSGeo:UK website, but also relevant here. 
+
