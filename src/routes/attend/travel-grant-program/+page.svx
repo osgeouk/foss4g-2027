@@ -67,7 +67,7 @@ The aim of the programme is to make FOSS4G more accessible to community members,
 
 ## Selection criteria
 
-Previous FOSS4G conferences have ranked applications using a points system. The criteria for FOSS4G 2027 are TBC, but are expected to be similar to the following:
+Applications are ranked using a points system based on the following criteria:
 
 | Criteria                                                         | Points           |
 | ---------------------------------------------------------------- | ---------------- |
