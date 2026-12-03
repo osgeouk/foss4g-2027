@@ -15,6 +15,14 @@ export type Edition = {
 
 const editions: Edition[] = [
   {
+    slug: '2026-12',
+    date: 'December 2026',
+    title: 'Newsletter #3: Volunteer and travel grant applications are open',
+    tagline: 'Volunteer sign-up and Travel Grant applications are open: apply by 31 January',
+    summary:
+      'Sign up to volunteer at FOSS4G 2027, or apply to the Travel Grant Programme for help with the cost of coming to Bristol. Travel grant applications close on 31 January 2027.'
+  },
+  {
     slug: '2026-11-theme',
     date: 'November 2026',
     title: 'Newsletter #2: Help shape the theme for FOSS4G 2027',

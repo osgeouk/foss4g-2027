@@ -47,10 +47,6 @@
         url: '/about/logo'
       },
       {
-        label: 'Volunteering',
-        url: '/attend/volunteering'
-      },
-      {
         label: 'Code of Conduct',
         url: '/attend/code-of-conduct'
       },
@@ -89,6 +85,14 @@
         url: '/attend/register'
       },
       {
+        label: 'Travel Grant Programme',
+        url: '/attend/travel-grant-program'
+      },
+      {
+        label: 'Volunteering',
+        url: '/attend/volunteering'
+      },
+      {
         label: 'UK Visa Information',
         url: '/attend/uk-visa-information'
       },
@@ -123,10 +127,6 @@
       // {
       //   label: 'Accommodation',
       //   url: '/attend/accommodation'
-      // },
-      // {
-      //   label: 'Travel Grant Programme',
-      //   url: '/attend/travel-grant-program'
       // }
     ]
   };
