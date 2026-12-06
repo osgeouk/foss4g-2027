@@ -19,6 +19,12 @@ title: Volunteering
 ## Who can volunteer?
 Anyone who would like to attend can volunteer!
 
+## When could I volunteer?
+The FOSS4G event runs from Monday 23rd of August until 29th of August. There are three parts to the event, two days of workshops (Monday 23rd and Tuesday 24th), three days of conference from (Wednesay 25th - Friday 27th) and the community events and code sprint which run over the weekend (Saturday 28th and Sunday 29th). You can see the programme outline for a more [granular breakdown](https://2027.foss4g.org/program/outline).
+
+## Where would I be volunteering? 
+The FOSS4G workshops and conference will take place at the University of Bristol, with workshops taking place in the Humanities department and the main conference taking place in Wills Memorial and Chemistry Buildings. Social events happen around the city, with exact locations kept up to date on the [programme outline page](https://2027.foss4g.org/program/outline).
+
 ## What will you be doing as a volunteer?
 We need help with some of the day-to-day running of the conference and we think you’ll be perfect for the job. As a volunteer, we’d like you to support us across the seven day conference. You’ll be assigned to a role half the time or less, the rest of the time you have full access to the conference.
 
