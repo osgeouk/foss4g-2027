@@ -11,7 +11,6 @@ title: Visit Bristol
   import Card from '$components/Card.svelte';
   import harbourFestival from '$images/visit-bristol-harbour-festival.jpg?enhanced';
   import balloonFiesta from '$images/visit-bristol-balloon-fiesta.jpg?enhanced';
-  import refugeeFestival from '$images/bristol-refugee-festival.jpg?enhanced';
 </script>
 
 <Heading>Visit Bristol</Heading>
@@ -66,18 +65,6 @@ Find out more about what to see and do at [Visit Bristol](https://visitbristol.c
 </Card>
 
 ## A City of Sanctuary
-
-<!-- Permission requested from Bristol City of Sanctuary (Nov 2026). Remove this image if not approved. -->
-<figure class="my-8">
-  <enhanced:img
-    src={refugeeFestival}
-    alt="People holding hands and dancing in a large circle on College Green during the Bristol Refugee Festival"
-    class="w-full rounded-4xl"
-  />
-  <figcaption class="mt-2 text-right text-xs text-slate-500">
-    Bristol Refugee Festival 2026. Credit: Diego Pena, Bristol Refugee Festival / <a href="https://bristol.cityofsanctuary.org/" target="_blank">Bristol City of Sanctuary</a>
-  </figcaption>
-</figure>
 
 Bristol is proud to be a **City of Sanctuary**, and has been part of the City of Sanctuary movement for over a decade. The city is committed to being a welcoming place where people seeking sanctuary feel safe and valued, and where their contribution to the community is recognised.
 
