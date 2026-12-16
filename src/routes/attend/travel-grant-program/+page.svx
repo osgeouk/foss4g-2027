@@ -41,8 +41,10 @@ You can support the programme by [donating to the OSGeo Travel Grant Program](ht
 
 Grants are awarded as a lump sum contribution towards travel, accommodation or other expenses, together with a full conference ticket including a workshop and the gala dinner.
 
-| Tier  | Applicants from | Grant (max) |
-| :---: | --------------- | :---------: |
+Your grant tier is determined by your **region of residence**: where you currently live and will travel to the conference from. It is **not** determined by your nationality. For example, a Brazilian national living in Germany would apply for tier 1, not tier 3. Nationality is only considered separately, as one of the [selection criteria](#selection-criteria) used to rank applications; it does not affect your grant tier.
+
+| Tier  | Region of residence | Grant (max) |
+| :---: | ------------------- | :---------: |
 | **1** | [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom) and [European Union](https://en.wikipedia.org/wiki/European_Union) | £225 |
 | **2** | [Europe](https://en.wikipedia.org/wiki/Europe) (not including countries in tier 1), [Asia](https://en.wikipedia.org/wiki/Asia) (excluding countries listed in tier 3), [North Africa](https://en.wikipedia.org/wiki/North_Africa), [North America](https://en.wikipedia.org/wiki/North_America), [Central America](https://en.wikipedia.org/wiki/Central_America) and the [Caribbean](https://en.wikipedia.org/wiki/Caribbean) | £450 |
 | **3** | [South America](https://en.wikipedia.org/wiki/South_America), [Sub-Saharan Africa](https://en.wikipedia.org/wiki/Sub-Saharan_Africa), [South Asia](https://en.wikipedia.org/wiki/South_Asia), [Southeast Asia](https://en.wikipedia.org/wiki/Southeast_Asia) and [Oceania](https://en.wikipedia.org/wiki/Oceania) | £900 |
@@ -65,7 +67,7 @@ The aim of the programme is to make FOSS4G more accessible to community members,
 - People presenting a talk or workshop at FOSS4G 2027.
 - People who contribute to OSGeo projects and open communities, such as open source software or OpenStreetMap.
 
-## Selection criteria
+<h2 id="selection-criteria">Selection criteria</h2>
 
 Applications are ranked using a points system based on the following criteria:
 
