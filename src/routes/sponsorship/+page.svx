@@ -56,7 +56,7 @@ Sponsorship has allowed us to lower the ticket prices for students and community
 
 ## Who runs FOSS4G?
 
-The success of our regional FOSS4G event in Leeds 2025 illustrated the need for a longer-term governance structure for the UK's geospatial community. [OSGeo:UK](https://uk.osgeo.org/) was formed as a  not-for-profit entity to support the long-term sustainability of our community in the region and is recognised as a local chapter of the OSGeo foundation.
+The success of our regional FOSS4G event in Leeds 2025 illustrated the need for a longer-term governance structure for the UK's geospatial community. [OSGeo:UK](https://uk.osgeo.org/) was formed as a not-for-profit entity to support the long-term sustainability of our community in the region and is recognised as a local chapter of the OSGeo foundation.
 
 A dedicated and experienced conference committee has been established to focus on the delivery of a successful FOSS4G 2027 in Bristol.
 
