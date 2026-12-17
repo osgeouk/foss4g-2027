@@ -80,7 +80,7 @@ Submit an abstract in English of between 800 and 1,000 words, containing suffici
 
 <h3 class="text-2xl font-light">Step 2</h3>
 
-**Deadline: June 1, 2027**
+**Deadline: June 16, 2027**
 
 Authors of accepted abstracts submit an extended paper of maximum 8 pages using the template **[TBC]**, addressing the reviewers' comments. It shall include original and unpublished research. Submitted papers will not be reviewed again, but will be checked for template conformance, for how the reviewers' comments have been addressed, and for plagiarism with specialised software. Papers can still be rejected if:
 
@@ -100,13 +100,13 @@ For work involving AI models, authors are encouraged to state the availability a
 
 <h3 class="text-2xl font-light">Publication</h3>
 
-Accepted papers will be published online with a DOI. Papers are published only if at least one author has registered for the conference (an accepted paper can still be rejected if no author participates in the conference and delivers an oral presentation on the paper).
+Accepted papers will be published online with a DOI. Papers are published only if at least one author has registered for the conference (an accepted paper can still be rejected if no author attends the conference and presents the paper).
 
 Conference contributions are available under the CC BY 4.0 licence. Papers whose authors do not agree with publication under the CC BY 4.0 licence will not be accepted.
 
 <h3 class="text-2xl font-light">Presentation, registration and policies</h3>
 
-Accepted contributions are presented as oral talks, posters or lightning talks; the format is decided after the review.
+Accepted contributions are presented as oral talks or lightning talks; the format is decided after the review.
 
 - **Oral presentation:** 30-minute slot, with a 20-minute talk, 5 minutes for questions and 5 minutes for changeover.
 - **Lightning talk:** 5 minutes (a 4-minute talk and 1 minute for setup).
