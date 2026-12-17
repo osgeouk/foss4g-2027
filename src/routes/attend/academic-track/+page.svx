@@ -17,8 +17,6 @@ The Academic Track at FOSS4G 2027 in **Bristol, United Kingdom** is a forum for 
 
 The Scientific Committee of the FOSS4G 2027 Academic Track invites original research contributions addressing any topic or domain connected to free and open source geospatial software, open geospatial standards, open geospatial data and open science. It will run across all three days of the main conference in Bristol, 25–27 August 2027.
 
-<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
-
 We welcome a broad range of contributions, including original research results achieved, case studies, work in progress and reviews. All submissions should clearly explain their contribution in the context of existing scientific literature and demonstrate their relevance to free and open source geospatial research. Papers that merely describe software tools or their applications, without critical evaluation or a clear scientific contribution, are not suitable for the Academic Track and should be submitted to the general FOSS4G call instead.
 
 Contributions from PhD students and early-stage researchers are particularly encouraged.
