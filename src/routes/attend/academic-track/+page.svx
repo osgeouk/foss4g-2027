@@ -9,18 +9,16 @@ title: Academic Track
 <script lang="ts">
   import Heading from '$components/Heading.svelte';
   import Card from '$components/Card.svelte';
+  import Button from '$components/Button.svelte';
 </script>
 
 <Heading>Academic Track</Heading>
 
-<Card title="Draft" color="secondary" compact>
-  <p class="m-0">This page is a draft. Dates, submission details and the publication venue for the FOSS4G 2027 Academic Track are still to be confirmed and may change.</p>
-</Card>
-
-
 The Academic Track at FOSS4G 2027 in **Bristol, United Kingdom** is a forum for researchers and practitioners to present original work on free and open source geospatial software, open data and open standards.
 
 The Scientific Committee of the FOSS4G 2027 Academic Track invites original research contributions addressing any topic or domain connected to free and open source geospatial software, open geospatial standards, open geospatial data and open science. It will run across all three days of the main conference in Bristol, 25–27 August 2027.
+
+<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
 
 We welcome a broad range of contributions, including original research results achieved, case studies, work in progress and reviews. All submissions should clearly explain their contribution in the context of existing scientific literature and demonstrate their relevance to free and open source geospatial research. Papers that merely describe software tools or their applications, without critical evaluation or a clear scientific contribution, will be rejected.
 
@@ -59,7 +57,9 @@ When submitting, authors select up to three topics from the list above.
 | Proceedings online| by 25 August 2027 |
 | Academic Track | 25–27 August 2027 |
 
+The call for papers is open. Submit your Academic Track abstract through the conference submission system.
 
+<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
 
 <h3 class="text-2xl font-light">Session type</h3>
 
@@ -75,6 +75,8 @@ Submission follows two mandatory steps.
 **Deadline: March 8, 2027**
 
 Submit an abstract in English of between 800 and 1,000 words, containing sufficient details for evaluation: the approach, results and concepts, why the work is relevant to geospatial free and open source software, and why it suits the Academic Track audience. Submissions are made through Pretalx. Proposals are not publicly visible until accepted. All authors receive feedback from the Scientific Committee.
+
+<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
 
 <h3 class="text-2xl font-light">Step 2</h3>
 

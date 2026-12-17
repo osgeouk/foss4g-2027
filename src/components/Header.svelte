@@ -98,7 +98,7 @@
         url: '/attend/childcare'
       },
       {
-        label: 'Academic Track (Draft)',
+        label: 'Academic Track',
         url: '/attend/academic-track'
       }
       // {
