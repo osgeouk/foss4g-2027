@@ -1,0 +1,117 @@
+---
+title: Academic Track
+---
+
+<svelte:head>
+  <title>Academic Track</title>
+</svelte:head>
+
+<script lang="ts">
+  import Heading from '$components/Heading.svelte';
+  import Button from '$components/Button.svelte';
+</script>
+
+<Heading>Academic Track</Heading>
+
+The Academic Track at FOSS4G 2027 in **Bristol, United Kingdom** is a forum for researchers and practitioners to present original work on free and open source geospatial software, open data and open standards.
+
+The Scientific Committee of the FOSS4G 2027 Academic Track invites original research contributions addressing any topic or domain connected to free and open source geospatial software, open geospatial standards, open geospatial data and open science. It will run across all three days of the main conference in Bristol, 25–27 August 2027.
+
+<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
+
+We welcome a broad range of contributions, including original research results achieved, case studies, work in progress and reviews. All submissions should clearly explain their contribution in the context of existing scientific literature and demonstrate their relevance to free and open source geospatial research. Papers that merely describe software tools or their applications, without critical evaluation or a clear scientific contribution, are not suitable for the Academic Track and should be submitted to the general FOSS4G call instead.
+
+Contributions from PhD students and early-stage researchers are particularly encouraged.
+
+Topics of interest include, but are not limited to:
+
+- Open geospatial AI: open-weight/open-source models and geospatial foundation models, open training data and benchmarks, reproducible training and evaluation
+- Licensing and governance of geospatial data and models, including the use of OpenStreetMap and other open data in model training
+- Open source software for digital/technological sovereignty
+- GeoAI and geospatial machine learning
+- Natural language processing and large language models
+- Open source software development
+- Open geospatial science
+- Open geospatial data and systems
+- Open hardware
+- Geospatial data sharing systems and big data analysis
+- Open geospatial cloud computing and cybersecurity
+- GIS for real-time applications, disaster response and recovery
+- Geospatial health informatics
+- Open (geo)education
+- Participatory mapping and crowdsourcing
+- Digital twins, urban analytics, sustainable urban planning and development
+- Humanitarian, ethical and peacebuilding applications of open geospatial technologies
+- Remote sensing for natural resources management, biodiversity and ecosystem services
+- Species distribution and environmental modelling
+
+When submitting, authors select up to three topics from the list above.
+
+| Milestone | Date |
+| --- | --- |
+| Call opens| mid-December 2026 |
+| **Abstract submission deadline (Step 1)** | **Monday 8 March 2027** |
+| Notification of acceptance | Friday 23 April 2027 |
+| Paper submission deadline (Step 2) | Wednesday 16 June 2027
+| Proceedings online| by 25 August 2027 |
+| Academic Track | 25–27 August 2027 |
+
+All deadlines are 23:59 UTC.
+
+<h3 class="text-2xl font-light">Session type</h3>
+
+- **Oral presentation:** 30-minute slot: 20 minutes for the talk, 5 minutes for questions and answers, and 5 minutes for participants to change rooms and for next-speaker setup.
+- **Lightning talk:** 5-minute speaker slot: 4 minutes for the talk and 1 minute for next-speaker setup.
+
+<h3 class="text-2xl font-light">How to Submit a Paper</h3>
+
+Submission follows two mandatory steps.
+
+<h3 class="text-2xl font-light">Step 1</h3>
+
+**Deadline: March 8, 2027**
+
+Submit an abstract in English of between 800 and 1,000 words, containing sufficient details for evaluation: the approach, results and concepts, why the work is relevant to geospatial free and open source software, and why it suits the Academic Track audience. Submissions are made through Pretalx. Proposals are not publicly visible until accepted. All authors receive feedback from the Scientific Committee.
+
+<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
+
+<h3 class="text-2xl font-light">Step 2</h3>
+
+**Deadline: June 16, 2027**
+
+Authors of accepted abstracts submit an extended paper of maximum 8 pages using the template **[TBC]**, addressing the reviewers' comments. It shall include original and unpublished research. Submitted papers will not be reviewed again, but will be checked for template conformance, for how the reviewers' comments have been addressed, and for plagiarism with specialised software. Papers can still be rejected if:
+
+1. They do not adhere to the template.
+2. The reviewers' comments have not been taken into consideration.
+3. The overall quality is insufficient for publication.
+
+Only papers that are submitted will be included in the programme.
+
+<h3 class="text-2xl font-light">Review criteria</h3>
+
+Abstracts are evaluated by the Scientific Committee on originality/scientific novelty, relevance for the FOSS4G community, presentation/clarity, and overall scientific value. As in all fields of science, reproducibility is considered among the evaluation criteria.
+
+The Scientific Committee pays particular attention to the reproducibility of the research (where applicable), meaning that all artefacts (input data, computational steps, methods and code) should be openly available so that consistent results can be obtained. When available, code shall be publicly released under an open source licence. The role of open source geospatial software in the work should be clearly highlighted. Failing to meet these reproducibility requirements without a clear reason (for example, confidential data) may result in rejection of the abstract or paper.
+
+For work involving AI models, authors are encouraged to state the availability and licences of the models, weights and training data used.
+
+<h3 class="text-2xl font-light">Publication</h3>
+
+Accepted papers will be published as open access proceedings, with a DOI for each paper (outlet to be confirmed). Papers are published only if at least one author has registered for the conference (an accepted paper can still be rejected if no author attends the conference and presents the paper).
+
+Conference contributions are available under the CC BY 4.0 licence. Papers whose authors do not agree with publication under the CC BY 4.0 licence will not be accepted.
+
+<h3 class="text-2xl font-light">Presentation, registration and policies</h3>
+
+Accepted contributions are presented as oral talks or lightning talks; the format is decided after the review.
+
+All conference participants, including speakers and presenters, are required to register for the conference. We can accept up to 2 papers per registered person. If two papers by the same registered author are accepted, one may be presented orally and the other as a lightning talk, or both may be lightning talks; the authors must write two papers in either case. Presentations should be prepared for delivery in English.
+
+- **Originality:** Submissions must present original and unpublished research.
+- **Open source:** Submissions promoting restricted-license or closed-source software will be rejected.
+- **Generative AI:** Authors must ensure transparency and accountability in any use of generative AI and explicitly declare it during the submission phase.
+- **Confidentiality:** Reviewers will not upload submissions to generative AI tools or carry out automated reviews using AI.
+
+<h3 class="text-2xl font-light">Contact</h3>
+
+Questions about the Academic Track can be sent to [academic@foss4g.org](mailto:academic@foss4g.org).
