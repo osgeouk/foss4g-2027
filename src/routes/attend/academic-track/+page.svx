@@ -8,7 +8,6 @@ title: Academic Track
 
 <script lang="ts">
   import Heading from '$components/Heading.svelte';
-  import Card from '$components/Card.svelte';
   import Button from '$components/Button.svelte';
 </script>
 
@@ -20,7 +19,7 @@ The Scientific Committee of the FOSS4G 2027 Academic Track invites original rese
 
 <Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
 
-We welcome a broad range of contributions, including original research results achieved, case studies, work in progress and reviews. All submissions should clearly explain their contribution in the context of existing scientific literature and demonstrate their relevance to free and open source geospatial research. Papers that merely describe software tools or their applications, without critical evaluation or a clear scientific contribution, will be rejected.
+We welcome a broad range of contributions, including original research results achieved, case studies, work in progress and reviews. All submissions should clearly explain their contribution in the context of existing scientific literature and demonstrate their relevance to free and open source geospatial research. Papers that merely describe software tools or their applications, without critical evaluation or a clear scientific contribution, are not suitable for the Academic Track and should be submitted to the general FOSS4G call instead.
 
 Contributions from PhD students and early-stage researchers are particularly encouraged.
 
@@ -57,9 +56,7 @@ When submitting, authors select up to three topics from the list above.
 | Proceedings online| by 25 August 2027 |
 | Academic Track | 25–27 August 2027 |
 
-The call for papers is open. Submit your Academic Track abstract through the conference submission system.
-
-<Button class="w-64" href="https://talks.osgeo.org/foss4g-2027-academic-track/cfp" target="_blank">Submit your work to the Call for Papers</Button>
+All deadlines are 23:59 UTC.
 
 <h3 class="text-2xl font-light">Session type</h3>
 
@@ -100,16 +97,13 @@ For work involving AI models, authors are encouraged to state the availability a
 
 <h3 class="text-2xl font-light">Publication</h3>
 
-Accepted papers will be published online with a DOI. Papers are published only if at least one author has registered for the conference (an accepted paper can still be rejected if no author attends the conference and presents the paper).
+Accepted papers will be published as open access proceedings, with a DOI for each paper (outlet to be confirmed). Papers are published only if at least one author has registered for the conference (an accepted paper can still be rejected if no author attends the conference and presents the paper).
 
 Conference contributions are available under the CC BY 4.0 licence. Papers whose authors do not agree with publication under the CC BY 4.0 licence will not be accepted.
 
 <h3 class="text-2xl font-light">Presentation, registration and policies</h3>
 
 Accepted contributions are presented as oral talks or lightning talks; the format is decided after the review.
-
-- **Oral presentation:** 30-minute slot, with a 20-minute talk, 5 minutes for questions and 5 minutes for changeover.
-- **Lightning talk:** 5 minutes (a 4-minute talk and 1 minute for setup).
 
 All conference participants, including speakers and presenters, are required to register for the conference. We can accept up to 2 papers per registered person. If two papers by the same registered author are accepted, one may be presented orally and the other as a lightning talk, or both may be lightning talks; the authors must write two papers in either case. Presentations should be prepared for delivery in English.
 
