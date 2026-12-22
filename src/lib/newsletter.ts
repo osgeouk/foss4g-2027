@@ -15,6 +15,14 @@ export type Edition = {
 
 const editions: Edition[] = [
   {
+    slug: '2026-12-academic',
+    date: 'December 2026',
+    title: 'Newsletter #4: The Academic Track is open',
+    tagline: 'The Academic Track call is open: submit your abstract by 8 March',
+    summary:
+      'Submit your research to the FOSS4G 2027 Academic Track by 8 March 2027. Plus season’s greetings from the organising committee, and super early bird registration opening in the first week of January.'
+  },
+  {
     slug: '2026-12',
     date: 'December 2026',
     title: 'Newsletter #3: Volunteer and travel grant applications are open',

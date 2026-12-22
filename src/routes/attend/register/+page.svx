@@ -15,7 +15,19 @@ title: Register
 
 ## Registration opening soon
 
-Super early bird registration for FOSS4G 2027 in Bristol is expected to open in **January 2027**.
+Super early bird registration for FOSS4G 2027 in Bristol opens in the **first week of January 2027**.
+
+## Ticket prices
+
+| Ticket           | Price    | Available                                                                |
+| ---------------- | -------- | ------------------------------------------------------------------------ |
+| Super early bird | **£250** | January 2027, limited to 100 tickets                                     |
+| Early bird       | **£300** | From February 2027, or as soon as the super early bird tickets sell out |
+| Regular          | **£444** | From March 2027                                                          |
+
+All prices include VAT.
+
+Super early bird tickets are limited to **100 tickets** and are on sale in **January** only. Once they have sold out, or from 1 February at the latest, early bird tickets go on sale for £300. Regular tickets are sold from March onwards for £444.
 
 ## Stay up to date
 
