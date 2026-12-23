@@ -25,7 +25,7 @@
       name: 'Evelyn Uuemaa',
       role: 'Co-chair',
       affiliation: 'University of Tartu',
-      bio: 'Evelyn is a professor of geoinformatics. She studies how land use affects water quality and uses machine learning to model changes in landscapes.',
+      bio: 'Evelyn is a Professor of Geoinformatics. She studies how land use affects water quality and uses machine learning to model changes in landscapes.',
       url: 'https://landscape-geoinformatics.ut.ee/team/evelyn_uuemaa/',
       label: 'Landscape Geoinformatics profile',
       photo: 'https://landscape-geoinformatics.ut.ee/images/team/evelyn.png'
@@ -52,7 +52,7 @@
       name: 'Nick Bearman',
       role: 'Advisory board',
       affiliation: '',
-      bio: 'Nick helps researchers and non-profit organisations use GIS to answer questions with data they already have. He writes books and training materials on GIS and also serves on the Bristol local organising committee.',
+      bio: 'Nick helps researchers and non-profit organisations use GIS to answer questions with data they already have. He writes books, runs training courses and offers consultancy on GIS.',
       url: 'https://nickbearman.com/',
       label: 'Training and consultancy',
       photo: nickPhoto
