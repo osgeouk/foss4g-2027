@@ -43,6 +43,10 @@
         url: '/organisers'
       },
       {
+        label: 'Scientific Committee',
+        url: '/scientific-committee'
+      },
+      {
         label: 'Our Logo',
         url: '/about/logo'
       },
