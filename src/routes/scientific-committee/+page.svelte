@@ -93,7 +93,7 @@
       </div>
       <div class="sm:col-span-2">
         <h2 class="text-primary mb-4 font-serif text-2xl">{member.name}</h2>
-        <p class="text-secondary mb-2 text-lg uppercase">{member.role}</p>
+        <p class="text-primary mb-2 text-lg uppercase">{member.role}</p>
         {#if member.affiliation}
           <p class="mb-2 font-medium">{member.affiliation}</p>
         {/if}
