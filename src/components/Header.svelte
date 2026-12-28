@@ -107,6 +107,10 @@
       {
         label: 'Academic Track',
         url: '/attend/academic-track'
+      },
+      {
+        label: 'Transport Information',
+        url: '/attend/transport'
       }
       // {
       //   label: 'Merchandise',
@@ -115,10 +119,6 @@
       // {
       //   label: 'Conference QField App',
       //   url: '/attend/app'
-      // },
-      // {
-      //   label: 'Transport Information',
-      //   url: '/attend/transport'
       // },
       // {
       //   label: 'Conference Venue',

@@ -1,0 +1,48 @@
+---
+title: Transport Information
+---
+
+<svelte:head>
+  <title>Transport Information</title>
+</svelte:head>
+
+<script lang="ts">
+  import Heading from '$components/Heading.svelte';
+</script>
+
+<Heading>Transport Information</Heading>
+
+FOSS4G 2027 takes place in **Bristol, United Kingdom**, from **23 to 29 August 2027**. Sessions will be held at the University of Bristol's [Wills Memorial Building](https://maps.bristol.ac.uk/prefabs/100s/104.html) and [Chemistry Building](https://maps.bristol.ac.uk/prefabs/100s/141.html), in the university precinct west of the city centre.
+
+## Arriving by Rail
+
+Bristol Temple Meads is the main station for central Bristol. Important to note that Bristol Parkway, to the north of the city, is a few miles from the city center. [Great Western Railway (GWR)](https://www.gwr.com/) serves Bristol from London Paddington and destinations across the South West; [CrossCountry](https://www.crosscountrytrains.co.uk/) connects Bristol with cities in the Midlands, North of England, Wales and Scotland.
+
+London trains arrive at Bristol Temple Meads in roughly 95 minutes, though journey times vary by service. Check [National Rail](https://www.nationalrail.co.uk/) and the train operators for current routes, fares and timetables before travelling. If travelling via Eurostar, trains depart from London Paddington: allow time to transfer from St Pancras International across London.
+
+From Temple Meads, the university precinct is about a 25-minute walk, including a steep uphill section. Local buses and taxis are alternatives; check the journey planners below for stops near **Park Street**, **Queens Road** or **University Road**. 
+
+## Arriving by Air
+
+[Bristol Airport](https://www.bristolairport.co.uk/) is south-west of the city and has flights from UK and European destinations, with connections available through international hubs. The [Bristol Airport Flyer](https://flyer.bristolairport.co.uk/) runs between the airport and central Bristol, with a journey of around 35 minutes. Buses also connect the airport with Bath and Weston-super-Mare; check the [Air Decker](https://www.firstbus.co.uk/bristol-bath-and-west/your-services/airport-flyer-services) and Flyer timetables for current routes and journey times.
+
+London Heathrow is another option. Direct coaches run from Heathrow to Bristol; rail travellers can take the Heathrow Express or Elizabeth line to Paddington and continue by train. Compare total journey times and fares when booking, and allow time for transfers.
+
+## Arriving by Road
+
+Bristol is reached from the M4 and M5 motorways, which meet north of the city. From the M4, use Junction 19 for the M32 into central Bristol. From the M5, Junction 18 connects with routes into the city; follow signs and check live traffic before setting off.
+
+Bristol has a Clean Air Zone. Check your vehicle against the relevant [Bristol Clean Air Zone guidance](https://www.bristol.gov.uk/residents/streets-travel/bristols-caz/charges-and-vehicle-checker) before driving. Park-and-ride services are available on the edges of Bristol; see [Travelwest](https://travelwest.info/park-ride/) for locations and service details.
+
+National coach services arrive at Bristol Bus & Coach Station, near the city centre. Check routes and fares with [National Express](https://www.nationalexpress.com/) and [FlixBus](https://www.flixbus.co.uk/).
+
+
+## Getting around the city
+
+Within the region and city, [First Bus](https://www.firstbus.co.uk/bristol-bath-and-west) runs many local services. Use its [journey planner](https://www.firstbus.co.uk/bristol-bath-and-west/plan-journey/journey-planner) or the [Travelwest journey planner](https://travelwest.info/) to plan trips and check service information.
+
+Buses serve the Park Street and Queens Road area in Bristol's university precinct; the walk from Temple Meads is possible but uphill. Bristol and Bath also have walking and cycling routes, with [e-bike and e-scooter hire](https://travelwest.info/e-scooter-e-bike-hire/) available in parts of the region.
+
+In Bristol, the [Ferry](https://www.bristolferry.com/ferry/) provides boat connections along the harbour, including stops near the city centre and Temple Meads. Taxis and private-hire vehicles are also available. Check routes, operating hours and accessibility details with providers before travelling.
+
+For venue access information, see the University of Bristol's [accessible Bristol guidance](https://www.bristol.ac.uk/students/support/disability-support/accessible-bristol/). If you have mobility or other access requirements, contact [info@foss4g.org](mailto:info@foss4g.org) for event-specific guidance.
