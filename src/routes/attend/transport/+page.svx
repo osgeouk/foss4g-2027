@@ -12,13 +12,13 @@ title: Transport Information
 
 <Heading>Transport Information</Heading>
 
-FOSS4G 2027 takes place in **Bristol, United Kingdom**, from **23 to 29 August 2027**. Sessions will be held at the University of Bristol's [Wills Memorial Building](https://maps.bristol.ac.uk/prefabs/100s/104.html) and [Chemistry Building](https://maps.bristol.ac.uk/prefabs/100s/141.html), in the university precinct west of the city centre.
+FOSS4G 2027 takes place in **Bristol, United Kingdom**, from **23 to 29 August 2027**. Sessions will be held at the University of Bristol's Wills Memorial Building and Chemistry Building, in the university precinct west of the city centre (see the [University of Bristol map](https://www.bristol.ac.uk/maps/university-map/)).
 
 ## Arriving by Rail
 
-Bristol Temple Meads is the main station for central Bristol. Important to note that Bristol Parkway, to the north of the city, is a few miles from the city center. [Great Western Railway (GWR)](https://www.gwr.com/) serves Bristol from London Paddington and destinations across the South West; [CrossCountry](https://www.crosscountrytrains.co.uk/) connects Bristol with cities in the Midlands, North of England, Wales and Scotland.
+Bristol Temple Meads is the main station for central Bristol. Note that Bristol Parkway, to the north of the city, is a few miles from the city centre. [Great Western Railway (GWR)](https://www.gwr.com/) serves Bristol from London Paddington and destinations across the South West; [CrossCountry](https://www.crosscountrytrains.co.uk/) connects Bristol with cities in the Midlands, North of England, Wales and Scotland.
 
-London trains arrive at Bristol Temple Meads in roughly 95 minutes, though journey times vary by service. Check [National Rail](https://www.nationalrail.co.uk/) and the train operators for current routes, fares and timetables before travelling. If travelling via Eurostar, trains depart from London Paddington: allow time to transfer from St Pancras International across London.
+London trains arrive at Bristol Temple Meads in roughly 95 minutes, though journey times vary by service. Check [National Rail](https://www.nationalrail.co.uk/) and the train operators for current routes, fares and timetables before travelling. If travelling via Eurostar, you will arrive at London St Pancras International; trains to Bristol depart from London Paddington, so allow time to transfer across London.
 
 From Temple Meads, the university precinct is about a 25-minute walk, including a steep uphill section. Local buses and taxis are alternatives; check the journey planners below for stops near **Park Street**, **Queens Road** or **University Road**. 
 
@@ -45,4 +45,4 @@ Buses serve the Park Street and Queens Road area in Bristol's university precinc
 
 In Bristol, the [Ferry](https://www.bristolferry.com/ferry/) provides boat connections along the harbour, including stops near the city centre and Temple Meads. Taxis and private-hire vehicles are also available. Check routes, operating hours and accessibility details with providers before travelling.
 
-For venue access information, see the University of Bristol's [accessible Bristol guidance](https://www.bristol.ac.uk/students/support/disability-support/accessible-bristol/). If you have mobility or other access requirements, contact [info@foss4g.org](mailto:info@foss4g.org) for event-specific guidance.
+For venue access information, see the University of Bristol's [AccessAble access guides](https://www.accessable.co.uk/organisations/university-of-bristol). If you have mobility or other access requirements, contact [info@foss4g.org](mailto:info@foss4g.org) for event-specific guidance.
