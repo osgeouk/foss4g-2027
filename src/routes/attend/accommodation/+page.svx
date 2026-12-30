@@ -3,12 +3,12 @@ title: Accommodation
 ---
 
 <svelte:head>
+
   <title>Accommodation</title>
 </svelte:head>
 
 <script lang="ts">
   import Heading from '$components/Heading.svelte';
-  import Link from '$components/Link.svelte';
 </script>
 
 <Heading>Accommodation</Heading>
@@ -19,8 +19,8 @@ Auckland has a wide range of accommodation options, from 5-star hotels, to backp
 
 The following providers have offered discounts for conference attendees:
 
-[Pullman Hotal](https://accorevents.com/offers/foss4g-conference)<br/>
-Corner Waterloo Quadrant &, Princes Street<br/>
+[Pullman Hotel](https://accorevents.com/offers/foss4g-conference)<br/>
+Corner Waterloo Quadrant & Princes Street<br/>
 15% OFF on flexible rate for accommodation at Pullman Auckland for the FOSS4G Conference using the above link.
 
 [Four Points by Sheraton](https://www.marriott.com/event-reservations/reservation-link.mi?id=1744068961146&key=CORP&guestreslink2=true&app=resvlink)<br/>
@@ -45,4 +45,3 @@ Corner Waterloo Quadrant &, Princes Street<br/>
 [Airbnb](https://www.airbnb.co.nz/)
 
 [Bookabach](https://www.bookabach.co.nz/)
-
