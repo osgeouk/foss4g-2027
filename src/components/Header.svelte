@@ -111,6 +111,10 @@
       {
         label: 'Transport Information',
         url: '/attend/transport'
+      },
+      {
+        label: 'Accommodation',
+        url: '/attend/accommodation'
       }
       // {
       //   label: 'Merchandise',
@@ -132,10 +136,6 @@
       //   label: 'Adventure Guide',
       //   url: '/attend/nz-adventures'
       // },
-      // {
-      //   label: 'Accommodation',
-      //   url: '/attend/accommodation'
-      // }
     ]
   };
 
