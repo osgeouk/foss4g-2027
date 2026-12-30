@@ -13,35 +13,25 @@ title: Accommodation
 
 <Heading>Accommodation</Heading>
 
-Auckland has a wide range of accommodation options, from 5-star hotels, to backpackers and vacation rental houses.
+Bristol has a wide range of accommodation options, from 5-star hotels, to backpackers and vacation rental houses.
 
-### Conference Discounts
+### Conference Discounts and Booking Help
 
-The following providers have offered discounts for conference attendees:
+We are still in the process of securing some help for delegates to help you find accommodation. We will update this page as we secure more options. 
 
-[Pullman Hotel](https://accorevents.com/offers/foss4g-conference)<br/>
-Corner Waterloo Quadrant & Princes Street<br/>
-15% OFF on flexible rate for accommodation at Pullman Auckland for the FOSS4G Conference using the above link.
-
-[Four Points by Sheraton](https://www.marriott.com/event-reservations/reservation-link.mi?id=1744068961146&key=CORP&guestreslink2=true&app=resvlink)<br/>
-396 Queen Street
+VisitWest is a not-for-profit partnership which offers a Convention Bureau service. This service provides a way to search for and book accommodation for the event. <br>
+You can head to the [FOSS4G27 Booking Search](https://meetbristolbathres.bzon.uk/event/foss4g-2027/) page to see what options are available. 
 
 ### Other Hotels
 
-[LyLo](https://www.lylo.com/auckland/)<br/>
-54 Cook St
-
-[Sofitel](https://www.sofitel-auckland.com/)<br/>
-21 Viaduct Harbour Avenue
-
-[Ibis Central](https://all.accor.com/hotel/6487/index.en.shtml)<br/>
-20 Wyndham Street
-
-[Avani Auckland Metropolis Residences](https://www.avanihotels.com/metropolis-auckland)<br/>
-40 Kitchener Street
+We will be adding more hotels here over the coming weeks.
 
 ### Vacation rentals
 
-[Airbnb](https://www.airbnb.co.nz/)
+The following services can be used to look for vaction rental options
 
-[Bookabach](https://www.bookabach.co.nz/)
+[Airbnb](https://www.airbnb.co.uk/)
+
+[Booking.com](https://www.booking.com/)
+
+This is not an exclusive list.
