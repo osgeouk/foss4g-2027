@@ -1,16 +1,17 @@
 <script lang="ts">
   import Heading from '$components/Heading.svelte';
   import nickPhoto from '$images/team/nick_b.jpg';
+  import weimingPhoto from '$images/team/weiming.jpg';
 
   const members = [
     {
       name: 'Weiming Huang',
       role: 'Co-chair',
       affiliation: 'University of Leeds',
-      bio: 'Weiming lectures in urban data science. He uses machine learning to study cities, combining sources such as OpenStreetMap, street-level imagery and records of how people move.',
+      bio: 'Weiming works on geospatial foundation models and spatial representation learning. He builds open models with open data such as OpenStreetMap to study cities, from land use to deprivation.',
       url: 'https://environment.leeds.ac.uk/geography/staff/13092/dr-weiming-huang',
       label: 'University profile',
-      photo: 'https://environment.leeds.ac.uk/images/resized/100x100-0-0-1-80-Profile_photo_11.jpg'
+      photo: weimingPhoto
     },
     {
       name: 'Levi Wolf',
